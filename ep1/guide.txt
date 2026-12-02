@@ -1,0 +1,26 @@
+sudo apt install libeigen3-dev 
+
+
+g++ -O2 -std=c++17 ep1_imp1.cpp -o ep1_imp1
+./ep1_imp1
+
+g++ -O2 -std=c++17 -I/usr/include/eigen3 ep1_imp2.cpp -o ep1_imp2
+./ep1_imp2
+
+g++ -O2 -std=c++17 -I/usr/include/eigen3 ep1_imp3.cpp -o ep1_imp3
+./ep1_imp3
+
+g++ -O2 -std=c++17 -I/usr/include/eigen3 ep1_imp4.cpp -o ep1_imp4
+./ep1_imp4
+
+g++ -O2 -std=c++17 -I/usr/include/eigen3 ep1_imp5.cpp -o ep1_imp5
+./ep1_imp5
+
+g++ -O2 -std=c++17 ep1_imp6a.cpp -o ep1_imp6a
+./ep1_imp6a
+
+g++ -O2 -std=c++17 ep1_imp6b.cpp -o ep1_imp6b
+./ep1_imp6b
+
+g++ -O2 -std=c++17 ep1_imp6c.cpp -o ep1_imp6c
+./ep1_imp6c
